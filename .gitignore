@@ -1,0 +1,29 @@
+# Ignore output files
+outputs/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Test images (keep sample images in repo)
+!FIRST_LOOK.webp
